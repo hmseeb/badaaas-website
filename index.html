@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BadAaaS deploys custom AI automation for SMBs in 72 hours. AI Media Buyers, AI Sales Agents, Intelligence Dashboards. Real results, no lock-in, month-to-month." />
+  <meta name="keywords" content="AI automation agency, SMB AI automation, AI media buyer, AI sales agents, business automation, intelligence dashboard, 72 hour deployment" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="BadAaaS" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BadAaaS — AI Automation for SMBs That Actually Works" />
+  <meta property="og:description" content="Deploy custom AI automation in 72 hours. 47 SMBs automated. 3.2× average ROI. No lock-in." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BadAaaS" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BadAaaS — AI Automation for SMBs" />
+  <meta name="twitter:description" content="Deploy custom AI automation in 72 hours. Real results, no lock-in." />
+
+  <title>BadAaaS — AI Automation for SMBs</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#00d4ff',
+            'bg-base': '#0a0a0f',
+          },
+          fontFamily: {
+            display: ['Clash Display', 'DM Sans', 'system-ui', 'sans-serif'],
+            body: ['Satoshi', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav id="nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="BadAaaS Home">Bad<span>Aaa</span>S</a>
+
+        <ul class="nav-links" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#case-studies">Results</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="#cta" class="btn btn-primary">Book a Call</a>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#case-studies" class="mobile-nav-link">Results</a>
+    <a href="#process" class="mobile-nav-link">Process</a>
+    <a href="#community" class="mobile-nav-link">Community</a>
+    <a href="#faq" class="mobile-nav-link">FAQ</a>
+    <a href="#cta" class="btn btn-primary btn-lg" style="margin-top:1rem;">Book a Call</a>
+  </div>
+
+  <main>
+
+    <!-- ============================================================
+         1. HERO
+         ============================================================ -->
+    <section id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="hero-eyebrow" role="note">AI Automation Agency for SMBs</div>
+
+        <h1 class="hero-headline">
+          Your Competitors
+          <span class="accent-line">Already Have AI.</span>
+        </h1>
+
+        <p class="hero-sub">
+          BadAaaS deploys custom AI automation for SMBs in 72 hours.
+          No lock-in. No fluff. Just results that show up in your numbers.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary btn-lg">
+            Book Your Strategy Call
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#case-studies" class="btn btn-ghost btn-lg">See Real Results</a>
+        </div>
+
+        <!-- Stats Ticker -->
+        <div class="stats-ticker" role="region" aria-label="Key metrics">
+          <div class="stat-item">
+            <div class="stat-number" data-count="47" data-suffix="">47</div>
+            <div class="stat-label">SMBs Automated</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="3.2" data-suffix="×" data-decimal="1">3.2×</div>
+            <div class="stat-label">Avg ROI Increase</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="72" data-suffix="hr">72hr</div>
+            <div class="stat-label">Avg Deployment</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="4.1" data-suffix="M" data-prefix="$" data-decimal="1">$4.1M</div>
+            <div class="stat-label">Revenue Attributed</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. SOCIAL PROOF BAR
+         ============================================================ -->
+    <div id="social-proof" aria-label="Clients we've worked with">
+      <div class="logos-label">Trusted by forward-thinking SMBs</div>
+      <div class="logos-wrapper">
+        <div class="logos-track" aria-hidden="true">
+          <!-- Set 1 -->
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M7 14h6l3-7 3 14 3-7h2" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Nexus Media</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M14 6l8 4.5v7L14 22l-8-4.5v-7L14 6z" stroke="#00d4ff" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Forge Realty</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <circle cx="14" cy="14" r="7" stroke="#00d4ff" stroke-width="1.8"/>
+              <path d="M14 10v4l2.5 2.5" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-name">Apex Legal</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M8 20l6-14 6 14M10 16h8" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Atlas Fitness</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <rect x="7" y="10" width="14" height="10" rx="2" stroke="#00d4ff" stroke-width="1.8"/>
+              <path d="M10 10V8a4 4 0 018 0v2" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-name">Ridge Commerce</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M7 18l4-8 4 4 4-8 2 4" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Crest Analytics</span>
+          </div>
+          <!-- Set 2 (duplicate for infinite scroll) -->
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M7 14h6l3-7 3 14 3-7h2" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Nexus Media</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M14 6l8 4.5v7L14 22l-8-4.5v-7L14 6z" stroke="#00d4ff" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Forge Realty</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <circle cx="14" cy="14" r="7" stroke="#00d4ff" stroke-width="1.8"/>
+              <path d="M14 10v4l2.5 2.5" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-name">Apex Legal</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M8 20l6-14 6 14M10 16h8" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Atlas Fitness</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <rect x="7" y="10" width="14" height="10" rx="2" stroke="#00d4ff" stroke-width="1.8"/>
+              <path d="M10 10V8a4 4 0 018 0v2" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-name">Ridge Commerce</span>
+          </div>
+          <div class="logo-item">
+            <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="6" fill="rgba(0,212,255,0.08)"/>
+              <path d="M7 18l4-8 4 4 4-8 2 4" stroke="#00d4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-name">Crest Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         3. CASE STUDIES
+         ============================================================ -->
+    <section id="case-studies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Case Studies</span>
+          <h2 class="section-title">Real businesses.<br>Real numbers.</h2>
+          <p class="section-sub">No vanity metrics. No cherry-picked screenshots. Here's what happens when we automate your growth engine.</p>
+        </div>
+
+        <div class="case-grid">
+          <!-- Card 1 -->
+          <article class="card case-card reveal reveal-delay-1">
+            <span class="case-tag">E-Commerce</span>
+            <div class="case-metric"><span>+340%</span> ROAS</div>
+            <h3 class="case-title">Apparel Brand Triples Return on Ad Spend</h3>
+            <p class="case-desc">Replaced manual ad management with our AI Media Buyer. Ad spend dropped 28% while revenue tripled. The AI reallocates budget every 6 hours based on real-time performance data.</p>
+            <div class="case-footer">
+              <span>Deployed in 68 hours</span>
+              <span>Meta &amp; Google Ads</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card case-card reveal reveal-delay-2">
+            <span class="case-tag">Real Estate</span>
+            <div class="case-metric"><span>23</span> leads/day</div>
+            <h3 class="case-title">Brokerage Gets 24/7 Lead Qualification</h3>
+            <p class="case-desc">AI Sales Agent handles initial outreach, qualification, and appointment booking. Team focuses exclusively on closings. From 4 leads/day to 23 — same team, zero extra hires.</p>
+            <div class="case-footer">
+              <span>Deployed in 72 hours</span>
+              <span>HubSpot + Calendly</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card case-card reveal reveal-delay-3">
+            <span class="case-tag">SaaS</span>
+            <div class="case-metric"><span>-67%</span> Churn</div>
+            <h3 class="case-title">B2B SaaS Kills Surprise Cancellations</h3>
+            <p class="case-desc">Intelligence Dashboard identified at-risk accounts 14 days before cancellation. Triggered automated re-engagement sequences. Churn dropped 67% in the first 60 days. Zero surprise churn since.</p>
+            <div class="case-footer">
+              <span>Deployed in 54 hours</span>
+              <span>Stripe + Intercom</span>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card case-card reveal reveal-delay-1">
+            <span class="case-tag">Hospitality</span>
+            <div class="case-metric"><span>+140%</span> bookings</div>
+            <h3 class="case-title">Restaurant Group Automates Full Guest Journey</h3>
+            <p class="case-desc">Review management, upselling sequences, and loyalty re-engagement — all automated. Reservations up 140%. Average check up 18%. Staff spends zero time on follow-up campaigns.</p>
+            <div class="case-footer">
+              <span>Deployed in 48 hours</span>
+              <span>Toast + Klaviyo</span>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card case-card reveal reveal-delay-2">
+            <span class="case-tag">Legal</span>
+            <div class="case-metric"><span>54 hrs</span> saved/mo</div>
+            <h3 class="case-title">Law Firm Automates Intake to Billing</h3>
+            <p class="case-desc">Intake, document prep, follow-up reminders, and billing workflows are now fully automated. 54 staff hours saved every month. Attorneys handle cases. AI handles everything else.</p>
+            <div class="case-footer">
+              <span>Deployed in 72 hours</span>
+              <span>Clio + DocuSign</span>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card case-card reveal reveal-delay-3">
+            <span class="case-tag">Fitness</span>
+            <div class="case-metric"><span>4.6×</span> retention</div>
+            <h3 class="case-title">Boutique Studio Keeps Members 4× Longer</h3>
+            <p class="case-desc">AI-powered churn prediction scores every member weekly. Personalized re-engagement sequences trigger before they go cold. Average member lifetime went from 4 months to 18 months.</p>
+            <div class="case-footer">
+              <span>Deployed in 66 hours</span>
+              <span>Mindbody + Twilio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. SERVICES
+         ============================================================ -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Services</span>
+          <h2 class="section-title">Three systems.<br>One competitive advantage.</h2>
+          <p class="section-sub">We don't build generic chatbots. We build custom automation infrastructure that directly moves your revenue metrics.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: AI Media Buyer -->
+          <article class="card service-card reveal reveal-delay-1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 17l4-8 4 4 4-6 4 4"/>
+                <path d="M21 21H3"/>
+              </svg>
+            </div>
+            <h3 class="service-name">AI Media Buyer</h3>
+            <p class="service-tagline">
+              Your ad budget, optimized 24 hours a day. No media buyer salary. No Monday morning audits. Just relentless ROAS improvement that never clocks out.
+            </p>
+            <ul class="service-features" role="list">
+              <li class="service-feature">Automated bid management across Meta, Google &amp; TikTok</li>
+              <li class="service-feature">Real-time creative performance testing</li>
+              <li class="service-feature">Intelligent budget reallocation every 6 hours</li>
+              <li class="service-feature">Anomaly alerts — stop bleeding before it hurts</li>
+            </ul>
+          </article>
+
+          <!-- Service 2: AI Sales Agents -->
+          <article class="card service-card reveal reveal-delay-2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+              </svg>
+            </div>
+            <h3 class="service-name">AI Sales Agents</h3>
+            <p class="service-tagline">
+              Your sales team that never sleeps. Qualifies leads, books meetings, and follows up until conversion — in every timezone, without a commission.
+            </p>
+            <ul class="service-features" role="list">
+              <li class="service-feature">24/7 inbound lead qualification &amp; scoring</li>
+              <li class="service-feature">Personalized multi-channel outreach sequences</li>
+              <li class="service-feature">CRM integration — everything synced automatically</li>
+              <li class="service-feature">Auto-books meetings directly into your calendar</li>
+            </ul>
+          </article>
+
+          <!-- Service 3: Intelligence Dashboard -->
+          <article class="card service-card reveal reveal-delay-3">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </div>
+            <h3 class="service-name">Intelligence Dashboard</h3>
+            <p class="service-tagline">
+              Every metric that matters, unified in one view. Know what's happening before it becomes a problem. Decide fast. No more data silos.
+            </p>
+            <ul class="service-features" role="list">
+              <li class="service-feature">Revenue forecasting with 90-day projections</li>
+              <li class="service-feature">AI-powered churn risk scoring for every customer</li>
+              <li class="service-feature">Unified ad &amp; sales performance reporting</li>
+              <li class="service-feature">Slack &amp; email alerts for critical thresholds</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PROCESS — 72-HOUR DEPLOYMENT
+         ============================================================ -->
+    <section id="process" style="background:var(--bg-1);">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Process</span>
+          <h2 class="section-title">72 hours from call<br>to live automation.</h2>
+          <p class="section-sub">Not a 3-month engagement. Not a discovery phase that lasts a quarter. We move fast because your competitors already are.</p>
+        </div>
+
+        <div class="process-timeline reveal">
+          <div class="process-step">
+            <div class="process-dot" aria-hidden="true">
+              <span class="process-hour">Hr 0</span>
+            </div>
+            <h3 class="process-title">Strategy Call</h3>
+            <p class="process-desc">30-minute call. We audit your current stack, identify the highest-ROI automation opportunity, and scope the build. No pitch deck. Just diagnosis.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-dot" aria-hidden="true">
+              <span class="process-hour">Hr 24</span>
+            </div>
+            <h3 class="process-title">Architecture &amp; Build</h3>
+            <p class="process-desc">We design and build your custom AI system. Tailored to your tools, your data, and your specific growth goal. Not a template.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-dot" aria-hidden="true">
+              <span class="process-hour">Hr 48</span>
+            </div>
+            <h3 class="process-title">Integration &amp; Testing</h3>
+            <p class="process-desc">We connect to your existing platforms and run the system against real data. Edge cases handled. You review before anything goes live.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-dot" aria-hidden="true">
+              <span class="process-hour">Hr 72</span>
+            </div>
+            <h3 class="process-title">Live &amp; Optimizing</h3>
+            <p class="process-desc">Your automation is running. We monitor performance for the first 7 days and make real-time adjustments. You start seeing results immediately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. DIFFERENTIATORS — 2×2 GRID
+         ============================================================ -->
+    <section id="differentiators">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Why BadAaaS</span>
+          <h2 class="section-title">We cover the<br>full growth stack.</h2>
+          <p class="section-sub">Most agencies own one piece. We automate the entire funnel — from first impression to repeat revenue.</p>
+        </div>
+
+        <div class="diff-grid">
+          <article class="card diff-card reveal reveal-delay-1">
+            <div class="diff-num" aria-hidden="true">01</div>
+            <div class="diff-content">
+              <h3 class="diff-title">Attraction</h3>
+              <p class="diff-desc">AI that finds your audience, tests your messaging, and scales what works — before you even wake up.</p>
+              <ul class="diff-list" role="list">
+                <li>Programmatic ad optimization</li>
+                <li>AI-generated creative variants</li>
+                <li>Audience expansion algorithms</li>
+                <li>Cost-per-lead reduction</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-2">
+            <div class="diff-num" aria-hidden="true">02</div>
+            <div class="diff-content">
+              <h3 class="diff-title">Conversion</h3>
+              <p class="diff-desc">Turn cold traffic into booked calls and signed contracts without adding headcount to your sales team.</p>
+              <ul class="diff-list" role="list">
+                <li>Automated lead qualification</li>
+                <li>Personalized follow-up sequences</li>
+                <li>CRM pipeline automation</li>
+                <li>Objection-handling playbooks</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-3">
+            <div class="diff-num" aria-hidden="true">03</div>
+            <div class="diff-content">
+              <h3 class="diff-title">Analytics</h3>
+              <p class="diff-desc">One dashboard to see everything that matters. No more switching between 8 platforms to understand your business.</p>
+              <ul class="diff-list" role="list">
+                <li>Unified revenue attribution</li>
+                <li>Churn prediction &amp; alerts</li>
+                <li>LTV forecasting</li>
+                <li>Competitive spend signals</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-4">
+            <div class="diff-num" aria-hidden="true">04</div>
+            <div class="diff-content">
+              <h3 class="diff-title">Systems</h3>
+              <p class="diff-desc">The boring operations that eat your team's time — automated, integrated, and quietly running in the background.</p>
+              <ul class="diff-list" role="list">
+                <li>Intake &amp; onboarding workflows</li>
+                <li>Document generation &amp; routing</li>
+                <li>Reporting &amp; reconciliation</li>
+                <li>Customer lifecycle management</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. COMMUNITY
+         ============================================================ -->
+    <section id="community" style="background:var(--bg-1);">
+      <div class="container">
+        <div class="community-inner">
+          <div class="community-content reveal">
+            <span class="section-label">Community</span>
+            <h2 class="community-headline">Join 300+ SMB operators automating their way up.</h2>
+            <p class="community-sub">
+              Our private Skool community isn't a support group. It's a competitive intelligence network. Real operators sharing what's working right now.
+            </p>
+
+            <ul class="community-benefits" role="list">
+              <li class="benefit-item">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" aria-hidden="true">
+                    <path d="M2 7l3 3 7-6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="benefit-text">
+                  <div class="benefit-title">Private Strategy Playbooks</div>
+                  <div class="benefit-desc">Automation blueprints for 20+ industries. Download and adapt.</div>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" aria-hidden="true">
+                    <path d="M2 7l3 3 7-6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="benefit-text">
+                  <div class="benefit-title">Weekly Live Teardowns</div>
+                  <div class="benefit-desc">We dissect a live automation build every week. See how the sausage is made.</div>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" aria-hidden="true">
+                    <path d="M2 7l3 3 7-6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="benefit-text">
+                  <div class="benefit-title">Direct Line to Founders</div>
+                  <div class="benefit-desc">Not a VA. Not a support ticket. The actual people who built your system.</div>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <div class="benefit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" aria-hidden="true">
+                    <path d="M2 7l3 3 7-6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="benefit-text">
+                  <div class="benefit-title">First Access to New Tools</div>
+                  <div class="benefit-desc">Every new automation we build gets tested with community members first.</div>
+                </div>
+              </li>
+            </ul>
+
+            <a href="#cta" class="btn btn-primary">Join the Community</a>
+          </div>
+
+          <div class="community-visual reveal reveal-delay-2">
+            <div class="community-card">
+              <div class="skool-header">
+                <div class="skool-avatar" aria-hidden="true">B</div>
+                <div class="skool-info">
+                  <div class="skool-name">BadAaaS Operator Network</div>
+                  <div class="skool-members">Private Skool Community</div>
+                </div>
+              </div>
+              <div class="skool-stats">
+                <div class="skool-stat">
+                  <div class="skool-stat-num">312</div>
+                  <div class="skool-stat-label">Members</div>
+                </div>
+                <div class="skool-stat">
+                  <div class="skool-stat-num">97%</div>
+                  <div class="skool-stat-label">Active</div>
+                </div>
+                <div class="skool-stat">
+                  <div class="skool-stat-num">4.9★</div>
+                  <div class="skool-stat-label">Rating</div>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:0.75rem;">
+                <div style="background:rgba(0,212,255,0.05);border:1px solid rgba(0,212,255,0.1);border-radius:10px;padding:1rem;">
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.25rem;">📌 This Week's Teardown</div>
+                  <div style="font-size:0.85rem;color:var(--text-primary);">AI-Powered Cold Outreach System That Booked 47 Calls in 30 Days</div>
+                </div>
+                <div style="background:rgba(0,212,255,0.05);border:1px solid rgba(0,212,255,0.1);border-radius:10px;padding:1rem;">
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.25rem;">🔥 Most Downloaded</div>
+                  <div style="font-size:0.85rem;color:var(--text-primary);">The 5-Automation Stack for E-Commerce (Copy &amp; Deploy)</div>
+                </div>
+                <div style="background:rgba(0,212,255,0.05);border:1px solid rgba(0,212,255,0.1);border-radius:10px;padding:1rem;">
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.25rem;">📅 Next Office Hours</div>
+                  <div style="font-size:0.85rem;color:var(--text-primary);">Thursday 2PM EST — ROAS Optimization Deep Dive</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. SECURITY
+         ============================================================ -->
+    <section id="security">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Security &amp; Trust</span>
+          <h2 class="section-title">Your data is yours.<br>Full stop.</h2>
+          <p class="section-sub">Enterprise-grade security without the enterprise price tag. We take data protection seriously because your business depends on it.</p>
+        </div>
+
+        <div class="security-grid reveal">
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 2l7 4v5c0 4-3 7-7 8-4-1-7-4-7-8V6l7-4z" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M7 10l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">SOC 2 Type II<br>In Progress</div>
+            <div class="security-badge-sub">Audit underway</div>
+          </div>
+
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke-linecap="round"/>
+                <path d="M6 10h8M10 6v8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">GDPR<br>Compliant</div>
+            <div class="security-badge-sub">EU data standards</div>
+          </div>
+
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="4" y="9" width="12" height="9" rx="2" stroke-linecap="round"/>
+                <path d="M7 9V6a3 3 0 016 0v3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">256-Bit<br>SSL Encryption</div>
+            <div class="security-badge-sub">All data in transit</div>
+          </div>
+
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 2C6 2 3 5 3 9c0 5 7 9 7 9s7-4 7-9c0-4-3-7-7-7z" stroke-linecap="round"/>
+                <path d="M10 7v3l2 2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">Data Never<br>Sold</div>
+            <div class="security-badge-sub">Ever. Period.</div>
+          </div>
+
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke-linecap="round"/>
+                <path d="M10 6v4l2.5 2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">99.9%<br>Uptime SLA</div>
+            <div class="security-badge-sub">Always running</div>
+          </div>
+
+          <div class="security-badge">
+            <div class="security-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5 5h10v7a5 5 0 01-10 0V5z" stroke-linecap="round"/>
+                <path d="M8 5V3.5a2 2 0 014 0V5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="security-badge-title">Month-to-Month<br>Contract</div>
+            <div class="security-badge-sub">No lock-in, ever</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. FAQ
+         ============================================================ -->
+    <section id="faq" style="background:var(--bg-1);">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">FAQ</span>
+          <h2 class="section-title">Questions we get.<br>Answers we give.</h2>
+          <p class="section-sub">No corporate non-answers. If you have a question we haven't addressed, book a call and we'll answer it in real time.</p>
+        </div>
+
+        <div class="faq-list reveal" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-1">
+              Is 72 hours actually realistic?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-1" role="region">
+              <div class="faq-answer-inner">
+                Yes — if your tools have APIs, which they almost certainly do. We've deployed in as little as 48 hours. The 72-hour commitment is our public guarantee, not our best-case estimate. The only thing that slows us down is waiting for access credentials from your side. Once we're in, we move.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-2">
+              Will it work with my existing software?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-2" role="region">
+              <div class="faq-answer-inner">
+                We integrate with 200+ platforms including Salesforce, HubSpot, Shopify, WooCommerce, Meta Ads, Google Ads, TikTok Ads, Klaviyo, Mailchimp, Stripe, QuickBooks, Clio, Mindbody, and more. If it has an API, we connect it. If it doesn't, we'll tell you upfront on the strategy call.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-3">
+              How accurate is the AI? What if it makes mistakes?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-3" role="region">
+              <div class="faq-answer-inner">
+                Accuracy depends on the quality of your data. Better data = better performance. Before we commit to building, we audit your current data and systems. If your data is a mess, we'll tell you honestly — and tell you how to fix it. All high-stakes automations include human approval checkpoints by default until you're confident.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-4">
+              How much does it cost?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-4" role="region">
+              <div class="faq-answer-inner">
+                We don't post pricing because every build is different. A single-channel AI Media Buyer is a different scope than a full four-system automation stack. Book a 30-minute strategy call and we'll scope it precisely. No pressure, no pitch deck, no surprise fees. If the numbers don't work for you, we'll say so.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-5">
+              What happens to my business data?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-5" role="region">
+              <div class="faq-answer-inner">
+                Your data is yours. We use 256-bit encryption for all data in transit, enterprise-grade cloud infrastructure, and strict access controls. We never sell, share, or train models on your data. You can request full data deletion at any time. We're GDPR-compliant and working toward SOC 2 Type II certification.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-6">
+              What makes BadAaaS different from every other "AI agency"?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-6" role="region">
+              <div class="faq-answer-inner">
+                Most "AI agencies" wrap ChatGPT in a Zapier zap and call it automation. We build custom systems tailored to your tools, your data, and your specific business goals. We integrate with your actual stack, deploy in 72 hours, and operate month-to-month because we don't need lock-in to keep you. If we're not delivering results, you leave. That's how we stay sharp.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. TEAM
+         ============================================================ -->
+    <section id="team">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">The Team</span>
+          <h2 class="section-title">Real humans.<br>Real accountability.</h2>
+          <p class="section-sub">When you work with BadAaaS, you work with us directly. Not an account manager. Not an offshore contractor. Us.</p>
+        </div>
+
+        <div class="team-grid">
+          <!-- Co-founder 1 -->
+          <article class="card team-card reveal reveal-delay-1">
+            <div class="team-avatar" aria-label="Alex Chen photo placeholder">AC</div>
+            <div>
+              <div class="team-role">Co-Founder &amp; CEO</div>
+              <h3 class="team-name">Alex Chen</h3>
+            </div>
+            <p class="team-bio">
+              Former growth lead at three VC-backed startups. Scaled one from $0 to $8M ARR before it was acquired. Obsessively focused on ROI over vanity metrics. Built BadAaaS because every agency he hired was too slow, too generic, and too expensive.
+            </p>
+            <div class="team-socials">
+              <a href="#" class="team-social" aria-label="Alex Chen on LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+              </a>
+              <a href="#" class="team-social" aria-label="Alex Chen on X (Twitter)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Co-founder 2 -->
+          <article class="card team-card reveal reveal-delay-2">
+            <div class="team-avatar" aria-label="Marcus Rivera photo placeholder">MR</div>
+            <div>
+              <div class="team-role">Co-Founder &amp; CTO</div>
+              <h3 class="team-name">Marcus Rivera</h3>
+            </div>
+            <p class="team-bio">
+              10 years building systems at scale. Previously engineered infrastructure processing $50M+ in annual ad spend. If it has an API, he's automated it. Has shipped 40+ production AI integrations across e-commerce, legal, real estate, and SaaS.
+            </p>
+            <div class="team-socials">
+              <a href="#" class="team-social" aria-label="Marcus Rivera on LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+              </a>
+              <a href="#" class="team-social" aria-label="Marcus Rivera on GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. FINAL CTA
+         ============================================================ -->
+    <section id="cta">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="reveal">
+          <span class="section-label" style="display:block;text-align:center;">Get Started</span>
+          <h2 class="cta-headline">
+            Ready to out-automate your competition?
+          </h2>
+          <p class="cta-sub">
+            Your strategy call is 30 minutes. Your automation is live in 72 hours. Your competitors don't need to know.
+          </p>
+
+          <div style="display:flex;justify-content:center;">
+            <a href="#" class="btn btn-primary btn-lg" style="font-size:1.1rem;padding:1.15rem 2.75rem;">
+              Book Your Strategy Call
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="cta-badges">
+            <span class="cta-badge">No lock-in</span>
+            <span class="cta-badge">72hr deployment</span>
+            <span class="cta-badge">Month-to-month</span>
+            <span class="cta-badge">Real results or we fix it</span>
+            <span class="cta-badge">30-min call, no pitch deck</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">Bad<span>Aaa</span>S</div>
+
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links" role="list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#case-studies">Results</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 BadAaaS. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
